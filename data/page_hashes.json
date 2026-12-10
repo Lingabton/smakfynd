@@ -4,7 +4,7 @@
     "lastmod": "2026-12-10"
   },
   "basta-vita-vin": {
-    "hash": "3d286505061274ebc15d79d548ea87d3",
+    "hash": "9e5bf8bb6ca1266852d0725b76ca9539",
     "lastmod": "2026-12-10"
   },
   "basta-bubbel": {
@@ -20,7 +20,7 @@
     "lastmod": "2026-12-10"
   },
   "vin-under-150-kr": {
-    "hash": "b800118767edbf8e9de6cd9a733f8623",
+    "hash": "1a6736ab110ff09a932d445060d4e2e1",
     "lastmod": "2026-12-10"
   },
   "vin-till-grillat": {
@@ -344,7 +344,7 @@
     "lastmod": "2026-12-10"
   },
   "vin-till-midsommar": {
-    "hash": "bd81a3109ff5fa1a168d328b62db5514",
+    "hash": "46ebd13befc42546e688013b13a4ae90",
     "lastmod": "2026-12-10"
   },
   "vin-till-kraftskiva": {
@@ -352,7 +352,7 @@
     "lastmod": "2026-09-04"
   },
   "/": {
-    "hash": "fc731d67d84447facd9b26d3aa2a4484",
+    "hash": "7933073951cc6d1f62412a4cc4eaea90",
     "lastmod": "2026-12-10"
   },
   "basta-bag-in-box": {
@@ -380,8 +380,8 @@
     "lastmod": "2026-06-23"
   },
   "billigt-och-bra-vin": {
-    "hash": "f59d28d02ab6763a4fb0db2f926231ee",
-    "lastmod": "2026-10-27"
+    "hash": "26187fba3230558bb951a4b0e6652bc1",
+    "lastmod": "2026-12-10"
   },
   "gabriels-val-april-2026": {
     "hash": "158b498d0787c8026aed5953a959a8c0",
@@ -413,6 +413,10 @@
   },
   "basta-vin-november-2026": {
     "hash": "768bdca9d31d645fda5e79c50fd0dae9",
+    "lastmod": "2026-12-10"
+  },
+  "basta-vin-december-2026": {
+    "hash": "2aecd67c9bf5a649baa6bf7560e6198e",
     "lastmod": "2026-12-10"
   }
 }
