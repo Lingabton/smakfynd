@@ -86,6 +86,18 @@ jobs:
         run: |
           python3 scripts/validate_data.py
 
+      # App data (docs/index.html + docs/wines*.json) used to ship only in manual
+      # SPA batches, which left the app on Oct 22 data for 7 weeks. It now ships
+      # automatically, all files together, only if the built pair renders
+      # correctly in a real browser. Failure here never blocks page/price updates.
+      - name: SPA smoke test
+        id: spa
+        continue-on-error: true
+        run: |
+          pip install -q playwright
+          python3 -m playwright install --with-deps chromium > /dev/null
+          python3 tests/smoke_spa.py
+
       - name: Fetch GSC data
         run: |
           if [ -z "$GSC_CREDS" ]; then
@@ -116,7 +128,14 @@ jobs:
         run: |
           git config user.name "Smakfynd Bot"
           git config user.email "bot@smakfynd.se"
-          # Stage only allowed docs/ files, never docs/index.html or docs/wines*.json
+          # App data ships only as a set, and only after the SPA smoke test passed
+          SPA_FILES="docs/index.html docs/wines.json docs/wines-unrated.json"
+          if [ "${{ steps.spa.outcome }}" = "success" ]; then
+            git add $SPA_FILES
+            echo "SPA smoke test passed: shipping app data"
+          else
+            echo "SPA smoke test failed: app data NOT shipped (pages and prices still deploy)"
+          fi
           git add site/ data/history/ data/prissankt_bootstrap.json data/gsc_history.json data/page_hashes.json data/deploy/corpus_lock.json
           # Stage shipped landing pages
           ALLOWLIST=$(python3 -c "import json,os; f='data/deploy/shipped_pages.json'; print(' '.join(f'docs/{p}/index.html' for p in json.load(open(f)))) if os.path.exists(f) else ''")
@@ -149,6 +168,12 @@ jobs:
           print('\n'.join(sorted(allowed)))
           ")
 
+          if [ "${{ steps.spa.outcome }}" = "success" ]; then
+            SHIPPED="$SHIPPED
+          $(printf '%s\n' $SPA_FILES)"
+          fi
+          SHIPPED=$(echo "$SHIPPED" | sed 's/^ *//')
+
           BLOCKED=""
           for f in $(git diff --cached --name-only -- docs/); do
             case "$f" in
@@ -163,8 +188,15 @@ jobs:
             echo "ABORT: These files are not in the shipped manifest and cannot be committed:"
             for f in $BLOCKED; do echo "  $f"; done
             echo ""
-            echo "To deploy docs/index.html or docs/wines*.json, add them to a deliberate SPA batch."
             exit 1
+          fi
+
+          # Coupling guard: index.html and wines.json never ship without each other
+          STAGED=$(git diff --cached --name-only -- $SPA_FILES | wc -l)
+          if [ "$STAGED" -ne 0 ] && ! git diff --cached --quiet -- docs/wines.json; then :
+          elif [ "$STAGED" -ne 0 ]; then
+            echo "SPA files staged without wines.json changes: shipping index.html alone is not allowed"
+            git reset -q -- $SPA_FILES
           fi
 
           if git diff --cached --quiet; then

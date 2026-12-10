@@ -1,0 +1,393 @@
+{
+  "date": "2026-11-25",
+  "vs": "2026-11-01",
+  "arrivals": 532,
+  "delistings": 397,
+  "price_changes": 8,
+  "assortment_moves": 91,
+  "stock_changes": 608,
+  "article_reuses": 19,
+  "detail": {
+    "arrivals": [
+      "119101",
+      "131001",
+      "137201",
+      "164421",
+      "181735",
+      "2009241",
+      "2009641",
+      "2012032",
+      "2012941",
+      "2032201",
+      "2032311",
+      "2032601",
+      "214021",
+      "216807",
+      "218301",
+      "230901",
+      "231608",
+      "234401",
+      "238034",
+      "252034",
+      "253335",
+      "255801",
+      "261608",
+      "263734",
+      "263801",
+      "264008",
+      "272001",
+      "272101",
+      "272221",
+      "274701",
+      "277701",
+      "3013901",
+      "3061101",
+      "3215202",
+      "3355101",
+      "3357001",
+      "3396401",
+      "3444901",
+      "3484701",
+      "3485001",
+      "3506301",
+      "3511101",
+      "3567701",
+      "464541",
+      "500101",
+      "501607",
+      "522001",
+      "5433701",
+      "560701",
+      "566001"
+    ],
+    "delistings": [
+      "1209401",
+      "1645701",
+      "2004801",
+      "2004901",
+      "200501",
+      "2007708",
+      "2009308",
+      "203511",
+      "207208",
+      "214101",
+      "230601",
+      "251408",
+      "259201",
+      "272301",
+      "289201",
+      "3028601",
+      "3056201",
+      "3066101",
+      "3132801",
+      "3156801",
+      "315701",
+      "3188401",
+      "3275501",
+      "3287801",
+      "3323101",
+      "3376001",
+      "3418001",
+      "3749101",
+      "3938901",
+      "3959901",
+      "463706",
+      "466001",
+      "500000001",
+      "5079901",
+      "5112001",
+      "5121901",
+      "5179001",
+      "5193001",
+      "5281701",
+      "5324101",
+      "5331601",
+      "5335901",
+      "5352601",
+      "5384701",
+      "5392201",
+      "5410501",
+      "5414201",
+      "5422302",
+      "5434101",
+      "5454801"
+    ],
+    "price_up": [
+      {
+        "nr": "9391801",
+        "old": 829.0,
+        "new": 969.0,
+        "pct": 17
+      },
+      {
+        "nr": "9006201",
+        "old": 180.0,
+        "new": 189.0,
+        "pct": 5
+      },
+      {
+        "nr": "9407601",
+        "old": 299.0,
+        "new": 309.0,
+        "pct": 3
+      }
+    ],
+    "price_down": [
+      {
+        "nr": "9425601",
+        "old": 959.0,
+        "new": 696.0,
+        "pct": -27
+      },
+      {
+        "nr": "9533701",
+        "old": 389.0,
+        "new": 369.0,
+        "pct": -5
+      },
+      {
+        "nr": "9048501",
+        "old": 180.0,
+        "new": 179.0,
+        "pct": -1
+      },
+      {
+        "nr": "9507601",
+        "old": 180.0,
+        "new": 179.0,
+        "pct": -1
+      },
+      {
+        "nr": "9534001",
+        "old": 201.0,
+        "new": 199.0,
+        "pct": -1
+      }
+    ],
+    "assortment_moves": [
+      {
+        "nr": "9482701",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9364701",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9552501",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9347201",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9488701",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9461101",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9371701",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9558501",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9554606",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9055401",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9480701",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9429401",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9478501",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9499501",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9263906",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9326901",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9551901",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9425601",
+        "from": "Tillfälligt sortiment",
+        "to": "Ordervaror"
+      },
+      {
+        "nr": "9554106",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      },
+      {
+        "nr": "9545501",
+        "from": "Webblanseringar",
+        "to": "Tillfälligt sortiment"
+      }
+    ],
+    "stock_changes": [
+      {
+        "nr": "787901",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "281801",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7145401",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7080301",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7211501",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "203401",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "5375701",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "9225101",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7050001",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7680601",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "7587001",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7905801",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7830601",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "5043101",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "5183204",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7439901",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7181201",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "7654201",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "5676601",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "7106401",
+        "was_oos": false,
+        "now_oos": true
+      }
+    ],
+    "article_reuses": [
+      "235708",
+      "7065401",
+      "7169801",
+      "7208501",
+      "7489701",
+      "7503708",
+      "7516301",
+      "7526001",
+      "7551301",
+      "7564401",
+      "7635301",
+      "7652001",
+      "7758701",
+      "7866801",
+      "7926801",
+      "7948001",
+      "7958301",
+      "9017301",
+      "9030901"
+    ]
+  }
+}

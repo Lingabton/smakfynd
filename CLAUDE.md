@@ -106,7 +106,9 @@ Konsensusbonus om crowd + expert överens.
 - **Token**: localStorage (inte httpOnly cookie) — workers är på annan subdomain
 - **Push to a named branch at end of every session** — even unfinished work. A branch on origin costs nothing and survives any local operation. Work has been lost twice to branch resets (build_manifest.py, Sprint 1 fixes) and recovered only because someone checked reflog
 - **Never take local docs/ versions when resolving merge conflicts with CI.** Always `git checkout --theirs docs/`. Local docs/ includes uncommitted builds (wines.json, index.html) that may be in a format the deployed SPA doesn't expect. This caused a 16-day outage (Sep 5-21) where wines.json was in envelope format while index.html expected a flat array
-- **docs/wines.json and docs/index.html are coupled.** Never deploy one without the other. The manifest guard blocks both in CI, but local merges bypass it
+- **docs/wines.json and docs/index.html are coupled.** Never deploy one without the other. Since Dec 2026 the daily CI ships them together automatically, only when `tests/smoke_spa.py` (headless Chromium: app renders all wines with prices, no JS errors) passes; otherwise neither ships. Local merges bypass this guard
+- **Corpus lock** lives in `data/deploy/corpus_lock.json`; `scripts/corpus_lock.py` re-baselines it in CI when drift is explained by SB delistings (see RUNBOOK 'Corpus drift')
+- **Landing pages only regenerate if listed in `data/deploy/shipped_pages.json`.** A page not on the list stays frozen (bubbel/nyår pages sat at September until Dec 2026)
 
 ## Landningssidor (67 st)
 
