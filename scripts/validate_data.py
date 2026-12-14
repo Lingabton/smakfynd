@@ -275,6 +275,12 @@ def validate(path, is_primary=True):
             if wine is not None and "vol" not in wine:
                 errors.append(f"[MISSING_VOLUME] /{slug}/: article {nr}")
 
+    # ── Placeholder text must never ship ──
+    for slug in sorted(os.listdir(DOCS)):
+        idx = DOCS / slug / "index.html"
+        if idx.is_file() and "PLACEHOLDER" in idx.read_text(errors="ignore"):
+            errors.append(f"[PLACEHOLDER] /{slug}/: page contains placeholder text")
+
     # ── Thin pages ──
     for slug in sorted(os.listdir(DOCS)):
         if slug in ("admin", "integritet", "tack", "specs"):

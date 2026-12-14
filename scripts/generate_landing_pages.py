@@ -1131,9 +1131,11 @@ def make_pages():
         },
         {
             "slug": "vin-till-nyar",
-            "title": f"Bästa vinerna till nyår {YEAR + 1}",
+            # The year of the nyårsafton people are shopping for: Dec 2026 -> "nyår 2026".
+            # Jan-Feb belong to the nyår just passed.
+            "title": f"Bästa vinerna till nyår {YEAR if NOW.month >= 3 else YEAR - 1} — bubbel till nyårsafton",
             "meta": f"Bästa bubbel och vin till nyårsfirandet. Champagne, Cava, Prosecco och mer. {DATE_STR}.",
-            "h1": f"Bästa vinerna till nyår",
+            "h1": f"Bästa vinerna till nyår {YEAR if NOW.month >= 3 else YEAR - 1}",
             "intro": "Nyår kräver bubbel! Här är de bästa mousserande vinerna för att fira in det nya året — från prisvärd Cava till exklusiv Champagne.",
             "wines": dedup_wines(sorted([w for w in in_store if w.get('pkg') == 'Flaska' and w.get('type') == 'Mousserande'],
                           key=lambda x: (-x.get('_score_raw', 0), str(x.get('nr', '')))))[:20],
@@ -1475,7 +1477,7 @@ def make_pages():
             "title": f"Champagne under 300 kr på Systembolaget {YEAR}",
             "meta": f"Alla {len([w for w in full_catalog_std if w.get('type')=='Mousserande' and 'frankrike'==(w.get('country') or '').lower() and ('champagne' in (w.get('region') or '').lower() or 'champagne' in (w.get('cat3') or '').lower()) and (w.get('price',999) or 999)<300])} helflaskor champagne under 300 kr på Systembolaget — {DATE_STR}.",
             "h1": f"Champagne under 300 kr — hela sortimentet ({YEAR})",
-            "intro": "[PLACEHOLDER — Gabriel skriver intro]",
+            "intro": "Riktig champagne behöver inte kosta en förmögenhet. Under 300 kr hittar du både de stora husens instegsviner och odlarchampagne från små producenter — ofta med mer karaktär per krona. Här är alla champagner under 300 kr på Systembolaget, rankade efter kvalitet och pris.",
             "intro2": f"Senast kontrollerat: {DATE_STR}.",
             "byline": "Skriven av Gabriel Linton, dryckesutbildad vid Grythyttan",
             "guide": {
