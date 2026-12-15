@@ -33,7 +33,10 @@ jobs:
       - name: Install Babel
         run: |
           cd $GITHUB_WORKSPACE
-          npm install --save-dev @babel/cli @babel/core @babel/preset-react
+          # Exact versions from package-lock.json, like validate.yml and weekly-update.yml.
+          # 'npm install <pkg>' resolved the newest release and broke on Babel's
+          # half-published 7.29.20 (2026-12-15).
+          npm ci
 
       - name: Create data directories
         run: |
