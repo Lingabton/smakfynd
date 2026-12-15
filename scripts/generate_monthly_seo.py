@@ -10,6 +10,9 @@ Run: python3 scripts/generate_monthly_seo.py
 """
 
 import json, os
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from price_drops import is_verified_drop
 from datetime import datetime
 from pathlib import Path
 
@@ -51,6 +54,9 @@ for p in all_wines:
         hist = _price_hist[nr]
         first = hist.get('price', 0) if isinstance(hist, dict) else hist
         if first and first > current: old_price = first
+    # Our snapshots must show this product at the higher price (article numbers get reused)
+    if old_price and not is_verified_drop(nr, p.get('name'), p.get('sub'), old_price):
+        old_price = None
     if old_price and old_price > current:
         drop_pct = round((old_price - current) / old_price * 100)
         if drop_pct >= 5:

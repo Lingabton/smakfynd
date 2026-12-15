@@ -12,6 +12,9 @@ Output: docs/prissankt/index.html
 """
 
 import json, os, glob
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from price_drops import is_verified_drop
 from datetime import datetime, date
 from pathlib import Path
 
@@ -79,6 +82,9 @@ for w in all_wines:
             else:
                 old_price = bootstrap_old
 
+    # Our snapshots must show this product at the higher price (article numbers get reused)
+    if old_price and not is_verified_drop(nr, w.get('name'), w.get('sub'), old_price):
+        old_price = None
     if old_price and old_price > current_price:
         savings = old_price - current_price
         pct = round((savings / old_price) * 100)
