@@ -418,8 +418,9 @@ class TestBadgeBands:
 
 class TestCorpusNumber:
     def test_locked_constant_is_set(self):
+        # The lock is re-baselined by corpus_lock.py (see test_corpus_lock.py),
+        # so no fixed value here: it went 4316 -> 4184 on 2026-12-10.
         assert LOCKED_CORPUS_COUNT > 0
-        assert LOCKED_CORPUS_COUNT == 4316
 
 
 # ═══════════════════════════════════════════════════════════
