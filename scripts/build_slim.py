@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Build smakfynd site with v2 data (crowd + expert + price scores)."""
 import json, os, math
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from price_drops import is_verified_drop
 from pathlib import Path
 
 BASE = Path(__file__).parent.parent
@@ -66,6 +69,9 @@ for p in data:
             else:
                 old_price = bootstrap_old
 
+    # Our snapshots must show this product at the higher price (article numbers get reused)
+    if old_price and not is_verified_drop(nr, p.get('name'), p.get('sub'), old_price):
+        old_price = None
     if old_price and old_price > current:
         drop_pct = round((old_price - current) / old_price * 100)
         if drop_pct >= 5:
