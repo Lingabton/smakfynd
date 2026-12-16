@@ -1,27 +1,27 @@
 {
   "basta-roda-vin": {
-    "hash": "b8e90942e2d6a43995944b1195c7ad5c",
-    "lastmod": "2026-12-10"
+    "hash": "556f9defdac8bc5f7c115c2de7d15d44",
+    "lastmod": "2026-12-16"
   },
   "basta-vita-vin": {
-    "hash": "3d286505061274ebc15d79d548ea87d3",
-    "lastmod": "2026-12-15"
+    "hash": "3851ff180b61ac393f5c6e73cf315bf1",
+    "lastmod": "2026-12-16"
   },
   "basta-bubbel": {
-    "hash": "99c50be87a5d146e85c9989de8826494",
-    "lastmod": "2026-12-14"
+    "hash": "af5a0ddc1bf6284f3fb61bde0e661501",
+    "lastmod": "2026-12-16"
   },
   "basta-rose": {
-    "hash": "a220945ed39a1e61670d6d58728defd2",
-    "lastmod": "2026-12-10"
+    "hash": "786f9edf8f3267962adad4548ab41433",
+    "lastmod": "2026-12-16"
   },
   "vin-under-100-kr": {
     "hash": "eb3cc6d7123782e3ec7784636040389d",
     "lastmod": "2026-12-10"
   },
   "vin-under-150-kr": {
-    "hash": "b800118767edbf8e9de6cd9a733f8623",
-    "lastmod": "2026-12-15"
+    "hash": "20dc38eafdc05b4ed182089ea376d667",
+    "lastmod": "2026-12-16"
   },
   "vin-till-grillat": {
     "hash": "5df17b49a7de9e42fe313401dad94827",
@@ -36,8 +36,8 @@
     "lastmod": "2026-09-04"
   },
   "basta-malbec": {
-    "hash": "76c1e877586c6c0286f81a29b7b6aef0",
-    "lastmod": "2026-12-10"
+    "hash": "fe7416dd7a12f1473f2c67c42d069b75",
+    "lastmod": "2026-12-16"
   },
   "basta-cabernet-sauvignon": {
     "hash": "3c3852f69f5984872f6e927d886fdcdb",
@@ -92,8 +92,8 @@
     "lastmod": "2026-09-04"
   },
   "basta-spanska-vin": {
-    "hash": "15538302bc893a96e11c273a78c23260",
-    "lastmod": "2026-12-14"
+    "hash": "a4bb974643346cf93806a87c1ffb01b4",
+    "lastmod": "2026-12-16"
   },
   "basta-chilenska-vin": {
     "hash": "5d328ad0dc2207f6f35f9a19de087313",
@@ -116,8 +116,8 @@
     "lastmod": "2026-09-04"
   },
   "vin-till-julmat": {
-    "hash": "dee3777600274df15ba05b168abed44e",
-    "lastmod": "2026-12-15"
+    "hash": "76af37583f2956c9b51e8e745de657af",
+    "lastmod": "2026-12-16"
   },
   "vin-till-kyckling": {
     "hash": "6c804bb50afd18b2ab33065cec37ba39",
@@ -260,16 +260,16 @@
     "lastmod": "2026-09-04"
   },
   "vin-till-nyar": {
-    "hash": "d450892d54caab8e54faf6cb49a85bfe",
-    "lastmod": "2026-12-14"
+    "hash": "cfe7be1550ee165c671a0524b86717ed",
+    "lastmod": "2026-12-16"
   },
   "basta-carmenere": {
     "hash": "76cd5d56cb5db17869aa1d29760e0fc3",
     "lastmod": "2026-09-04"
   },
   "basta-champagne": {
-    "hash": "616560d25c601d1b8d2c827a3781b0dc",
-    "lastmod": "2026-12-14"
+    "hash": "26efeef97ba94b3a2c1e249b6df8a621",
+    "lastmod": "2026-12-16"
   },
   "basta-roda-boxvin": {
     "hash": "a588fc1839f0686d66be463f7e70620f",
@@ -324,8 +324,8 @@
     "lastmod": "2026-09-04"
   },
   "champagne-under-300-kr": {
-    "hash": "ec332b29073707cf57473b9b3b0a0cea",
-    "lastmod": "2026-12-14"
+    "hash": "6ee111685dc972b3a6eecad86bd649c3",
+    "lastmod": "2026-12-16"
   },
   "champagne-under-500-kr": {
     "hash": "8e3eb4d0827dcf3fe467b3d1cf54b652",
@@ -344,16 +344,16 @@
     "lastmod": "2026-12-10"
   },
   "vin-till-midsommar": {
-    "hash": "bd81a3109ff5fa1a168d328b62db5514",
-    "lastmod": "2026-12-15"
+    "hash": "e13f48b636489bb6decac2a1706d7fee",
+    "lastmod": "2026-12-16"
   },
   "vin-till-kraftskiva": {
     "hash": "be8aacd5649db6e9d91a1103721382f3",
     "lastmod": "2026-09-04"
   },
   "/": {
-    "hash": "9c7b5151d2975e063052d1e84018b203",
-    "lastmod": "2026-12-15"
+    "hash": "dc1fb118a1317038786fc25f1ffe07f9",
+    "lastmod": "2026-12-16"
   },
   "basta-bag-in-box": {
     "hash": "74bc4507207d2278517a658c49b62c76",
@@ -416,7 +416,7 @@
     "lastmod": "2026-12-10"
   },
   "basta-vin-december-2026": {
-    "hash": "2bb8d77b55eacc408633cc82f0e1a8e6",
-    "lastmod": "2026-12-15"
+    "hash": "2aecd67c9bf5a649baa6bf7560e6198e",
+    "lastmod": "2026-12-16"
   }
 }
