@@ -127,6 +127,9 @@ jobs:
             data/expert_cache.json
           key: wine-data-${{ github.run_number }}
 
+      - name: Record scored count
+        run: python3 scripts/health_digest.py --record-only
+
       - name: Commit and push
         run: |
           git config user.name "Smakfynd Bot"

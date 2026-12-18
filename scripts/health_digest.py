@@ -148,20 +148,33 @@ def check_gsc():
     if not gsc_file.exists():
         return status("red", "No GSC data file", "Set up GSC credentials and run fetch_gsc.py")
     try:
-        mtime = datetime.fromtimestamp(os.path.getmtime(gsc_file))
+        # Use the export date inside the file, never its mtime: a fresh checkout in CI
+        # sets mtime to today, which hid a GSC fetch that had not run since July 2026.
+        data = json.load(open(gsc_file))
+        exported = data.get("exported")
+        mtime = (datetime.strptime(exported[:10], "%Y-%m-%d") if exported
+                 else datetime.fromtimestamp(os.path.getmtime(gsc_file)))
         age = datetime.now() - mtime
         if age > timedelta(days=14):
-            return status("red", f"GSC data is {age.days} days stale (last modified {mtime.strftime('%Y-%m-%d')})",
-                          "Check GSC credentials and fetch_gsc.py")
+            return status("red", f"GSC data is {age.days} days stale (exported {mtime.strftime('%Y-%m-%d')})",
+                          "Add the GSC_CREDENTIALS_JSON repo secret: without it CI skips fetch_gsc.py")
         if age > timedelta(days=7):
             return status("amber", f"GSC data is {age.days} days old")
-        data = json.load(open(gsc_file))
         totals = data.get("totals", {})
         clicks = totals.get("clicks", 0)
         impressions = totals.get("impressions", 0)
-        return status("green", f"GSC: {clicks} clicks, {impressions} impressions (updated {mtime.strftime('%Y-%m-%d')})")
+        return status("green", f"GSC: {clicks} clicks, {impressions} impressions (exported {mtime.strftime('%Y-%m-%d')})")
     except Exception as e:
         return status("red", f"Cannot parse GSC data: {e}")
+
+
+def check_alerts():
+    """In CI, RED alerts reach anyone only if the Resend secrets are set."""
+    if os.environ.get("CI") and not os.environ.get("RESEND_API_KEY"):
+        return status("amber", "RED alerts are not emailed: RESEND_API_KEY is not set",
+                      "Add the RESEND_API_KEY and FROM_EMAIL repo secrets")
+    return status("green", "Alert email configured" if os.environ.get("RESEND_API_KEY")
+                  else "Local run: alerts fall back to a macOS notification")
 
 
 def check_scored_history():
@@ -259,6 +272,13 @@ def check_live_site():
 
 
 def main():
+    if "--record-only" in sys.argv:
+        # CI runs this before "Commit and push" so scored_history.json is saved;
+        # the full digest runs after the commit, too late for its append to persist.
+        r = check_corpus()
+        print(f"Scored count recorded: {r['msg']}")
+        return 0
+
     print("=" * 60)
     print("  SMAKFYND HEALTH DIGEST")
     print(f"  {datetime.now().strftime('%Y-%m-%d %H:%M')}")
@@ -273,8 +293,12 @@ def main():
         "Price history": check_price_history,
         "Wine-list stability": check_wine_list_stability,
         "GSC data": check_gsc,
+        "Alerts": check_alerts,
         "Deploy tracking": check_deploy_size,
     }
+
+    if os.environ.get("CI") and not (DATA_DIR / "list_hashes.json").exists():
+        del checks["Wine-list stability"]  # gitignored, made only by a local verify_determinism.py run
 
     results = {}
     worst = "green"

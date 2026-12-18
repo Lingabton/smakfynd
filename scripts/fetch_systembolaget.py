@@ -262,24 +262,53 @@ def save_price_snapshot(products):
     if os.path.exists(first_seen_file):
         first_seen = json.load(open(first_seen_file))
 
+    from price_drops import _history as _price_history
+
+    def _fingerprints_seen(nr):
+        return {n for _, n in _price_history()[1].get(nr, {}).values()}
+
     new_count = 0
     drop_count = 0
+    reset_count = 0
     for nr, row in snapshot.items():
         price = row["p"]
-        if nr not in first_seen:
-            first_seen[nr] = {"price": price, "date": today}
+        fp = row.get("n")
+        entry = first_seen.get(nr)
+        # Systembolaget reuses article numbers: a new product under an old number
+        # starts a fresh entry instead of inheriting the old product's price.
+        if isinstance(entry, dict) and fp and entry.get("n") and entry["n"] != fp:
+            entry = None
+            reset_count += 1
+        if entry is None:
+            first_seen[nr] = {"price": price, "date": today, "n": fp}
             new_count += 1
         else:
-            entry = first_seen[nr]
+            if isinstance(entry, dict) and fp and not entry.get("n"):
+                # Entry from before fingerprints. If our snapshots show this number
+                # under another product, its price belongs to that product: reset.
+                if any(n and n != fp for n in _fingerprints_seen(nr)):
+                    first_seen[nr] = {"price": price, "date": today, "n": fp}
+                    reset_count += 1
+                    continue
+                entry["n"] = fp  # otherwise track from now on
+                if entry.get("drop_price"):
+                    # drop_date used to be rewritten to the run date every day: restore
+                    # the first day our snapshots show the reduced price
+                    days = [d for d, (p, n) in _price_history()[1].get(nr, {}).items()
+                            if p == entry["drop_price"] and n in (None, fp)]
+                    if days:
+                        entry["drop_date"] = min(days)
             old_price = entry.get("price", 0) if isinstance(entry, dict) else entry
             if price < old_price:
                 pct = round((old_price - price) / old_price * 100)
-                if pct >= 5:
-                    first_seen[nr] = {"price": old_price, "date": entry.get("date", today) if isinstance(entry, dict) else today, "drop_date": today, "drop_price": price}
+                already = isinstance(entry, dict) and entry.get("drop_price") == price
+                if pct >= 5 and not already:
+                    # drop_date = the day this price was first seen, not every day after
+                    first_seen[nr] = {"price": old_price, "date": entry.get("date", today) if isinstance(entry, dict) else today, "drop_date": today, "drop_price": price, "n": fp}
                     drop_count += 1
 
     json.dump(first_seen, open(first_seen_file, "w"))
-    print(f"  First-seen: {len(first_seen)} total, {new_count} new, {drop_count} new drops")
+    print(f"  First-seen: {len(first_seen)} total, {new_count} new ({reset_count} reused numbers reset), {drop_count} new drops")
 
     # Compute daily deltas against yesterday's snapshot
     yesterday_files = sorted([f for f in os.listdir(HIST_DIR)
