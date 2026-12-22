@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-22",
+  "vs": "2026-12-21",
+  "arrivals": 17,
+  "delistings": 24,
+  "price_changes": 0,
+  "assortment_moves": 0,
+  "stock_changes": 96,
+  "article_reuses": 3,
+  "detail": {
+    "arrivals": [
+      "254301",
+      "5108901",
+      "630701",
+      "7041601",
+      "7119601",
+      "7189101",
+      "7231001",
+      "7391101",
+      "7421701",
+      "7492301",
+      "751802",
+      "7560701",
+      "7769801",
+      "7879401",
+      "8142201",
+      "8146601",
+      "9405201"
+    ],
+    "delistings": [
+      "3133001",
+      "5083001",
+      "7031201",
+      "7084808",
+      "7105901",
+      "7247801",
+      "7287601",
+      "7540901",
+      "7685001",
+      "7744101",
+      "7818406",
+      "9057201",
+      "9069201",
+      "9110501",
+      "9242201",
+      "9312101",
+      "9324501",
+      "9344501",
+      "9355801",
+      "9374001",
+      "9423701",
+      "9527101",
+      "9531401",
+      "9577101"
+    ],
+    "price_up": [],
+    "price_down": [],
+    "assortment_moves": [],
+    "stock_changes": [
+      {
+        "nr": "7309608",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "9223601",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7502601",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "238034",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "7978101",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7383801",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7375301",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7644601",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7502901",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7925401",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "7099301",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "9387501",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "9017801",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "5302301",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "209701",
+        "was_oos": true,
+        "now_oos": false
+      },
+      {
+        "nr": "7513801",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "8751810",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "9439601",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "9479401",
+        "was_oos": false,
+        "now_oos": true
+      },
+      {
+        "nr": "2009221",
+        "was_oos": false,
+        "now_oos": true
+      }
+    ],
+    "article_reuses": [
+      "7128201",
+      "7862701",
+      "7976601"
+    ]
+  }
+}
