@@ -4,8 +4,8 @@
     "lastmod": "2026-12-25"
   },
   "basta-vita-vin": {
-    "hash": "c7c343040e15a161a5e84f96caef231f",
-    "lastmod": "2026-12-25"
+    "hash": "70adee6c6690407be6e321cfd8d4b65a",
+    "lastmod": "2026-12-27"
   },
   "basta-bubbel": {
     "hash": "b81b05e25f405970431c7383ef7f5c1d",
@@ -20,8 +20,8 @@
     "lastmod": "2026-12-24"
   },
   "vin-under-150-kr": {
-    "hash": "9f45e649557fa43609627316d1596da0",
-    "lastmod": "2026-12-24"
+    "hash": "66f73be0cbeb8e25c568465152ee653c",
+    "lastmod": "2026-12-27"
   },
   "vin-till-grillat": {
     "hash": "5df17b49a7de9e42fe313401dad94827",
@@ -92,8 +92,8 @@
     "lastmod": "2026-09-04"
   },
   "basta-spanska-vin": {
-    "hash": "cebe6730f6ddc6765fed7aa8f0fab36a",
-    "lastmod": "2026-12-26"
+    "hash": "539011a330331c5100412cfb3ce9c080",
+    "lastmod": "2026-12-27"
   },
   "basta-chilenska-vin": {
     "hash": "5d328ad0dc2207f6f35f9a19de087313",
@@ -116,8 +116,8 @@
     "lastmod": "2026-09-04"
   },
   "vin-till-julmat": {
-    "hash": "1e01862b3330d58516078afc00fb7417",
-    "lastmod": "2026-12-24"
+    "hash": "ad2cef28b5a48c0e7a5a9d0eafecd2d9",
+    "lastmod": "2026-12-27"
   },
   "vin-till-kyckling": {
     "hash": "6c804bb50afd18b2ab33065cec37ba39",
@@ -344,16 +344,16 @@
     "lastmod": "2026-12-24"
   },
   "vin-till-midsommar": {
-    "hash": "d509825ef327801430fa17e34c041205",
-    "lastmod": "2026-12-25"
+    "hash": "e2b00ecd64b637c49a0ee1828080a971",
+    "lastmod": "2026-12-27"
   },
   "vin-till-kraftskiva": {
     "hash": "be8aacd5649db6e9d91a1103721382f3",
     "lastmod": "2026-09-04"
   },
   "/": {
-    "hash": "601a555ab7b8523971d89595779d18de",
-    "lastmod": "2026-12-26"
+    "hash": "e52f76e42ee95962d1afc61d0a720e8a",
+    "lastmod": "2026-12-27"
   },
   "basta-bag-in-box": {
     "hash": "74bc4507207d2278517a658c49b62c76",
@@ -416,7 +416,7 @@
     "lastmod": "2026-12-10"
   },
   "basta-vin-december-2026": {
-    "hash": "5c59c335e02747f13cc574e27ce78f3f",
-    "lastmod": "2026-12-26"
+    "hash": "2aecd67c9bf5a649baa6bf7560e6198e",
+    "lastmod": "2026-12-27"
   }
 }
