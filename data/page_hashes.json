@@ -352,8 +352,8 @@
     "lastmod": "2026-09-04"
   },
   "/": {
-    "hash": "9ce5896f844ef17b720859ed4114abc1",
-    "lastmod": "2027-01-01"
+    "hash": "ba9bf68cc189dd940ba96c99ab6ce89f",
+    "lastmod": "2027-01-02"
   },
   "basta-bag-in-box": {
     "hash": "74bc4507207d2278517a658c49b62c76",
@@ -380,8 +380,8 @@
     "lastmod": "2026-06-23"
   },
   "billigt-och-bra-vin": {
-    "hash": "26187fba3230558bb951a4b0e6652bc1",
-    "lastmod": "2026-12-10"
+    "hash": "ae27346e51da33aeaf05943b7bbc6d0a",
+    "lastmod": "2027-01-02"
   },
   "gabriels-val-april-2026": {
     "hash": "158b498d0787c8026aed5953a959a8c0",
@@ -417,6 +417,10 @@
   },
   "basta-vin-december-2026": {
     "hash": "2aecd67c9bf5a649baa6bf7560e6198e",
+    "lastmod": "2027-01-01"
+  },
+  "basta-vin-januari-2027": {
+    "hash": "9d1781040c5217416b2d9f7b87984a26",
     "lastmod": "2027-01-01"
   }
 }

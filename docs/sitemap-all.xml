@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://smakfynd.se</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -559,6 +559,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://smakfynd.se/basta-vin-januari-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://smakfynd.se/basta-vin-juli-2026/</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -596,7 +602,7 @@
   </url>
   <url>
     <loc>https://smakfynd.se/billigt-och-bra-vin/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
